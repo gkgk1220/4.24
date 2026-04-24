@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hummingbird Intelligent Manufacturing - Premium Food Trailers & Toilet Trailers</title>
+    <meta name="description" content="Leading manufacturer of custom food trailers, food trucks, toilet trailers, and restroom trailers. ISO certified quality, global shipping.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 50 50" width="40" height="40">
+                        <path d="M25 5 L45 20 L45 40 L5 40 L5 20 Z" fill="currentColor" opacity="0.8"/>
+                        <path d="M25 10 L40 22 L40 38 L10 38 L10 22 Z" fill="currentColor"/>
+                        <circle cx="25" cy="28" r="5" fill="#fff"/>
+                    </svg>
+                </div>
+                <span class="logo-text">HUMMINGBIRD</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary">Get Quote</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span>🏭 Custom Manufacturing Since 2023</span>
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Premium Mobile Solutions<br>
+                <span class="text-gradient">Food Trailers & Sanitation Units</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                ISO-certified manufacturer specializing in custom food trailers, mobile kitchens, 
+                and portable toilet/restroom trailers. Engineered for durability, designed for your success.
+            </p>
+            <div class="hero-buttons" data-animate="fade-up" data-delay="300">
+                <a href="#products" class="btn btn-primary btn-lg">Explore Products</a>
+                <a href="#contact" class="btn btn-outline btn-lg">Request Catalog</a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="500">0</span><span>+</span>
+                    <span class="stat-label">Units Delivered</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="30">0</span><span>+</span>
+                    <span class="stat-label">Countries Served</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="100">0</span><span>%</span>
+                    <span class="stat-label">Custom Solutions</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">About Hummingbird</span>
+                <h2 class="section-title">Crafting Mobile Business Solutions</h2>
+                <p class="section-desc">
+                    Based in Weifang, Shandong, we combine precision engineering with innovative design 
+                    to deliver world-class mobile food and sanitation solutions.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content" data-animate="fade-right">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>
+                            Founded in 2023, Hummingbird Intelligent Manufacturing (Weifang) Intelligent 
+                            Technology Co., Ltd. has quickly established itself as a trusted name in the 
+                            mobile business equipment industry.
+                        </p>
+                        <p>
+                            Our state-of-the-art manufacturing facility in Weifang spans over 10,000㎡, 
+                            equipped with advanced production lines and a rigorous quality control system 
+                            certified to ISO 9001 standards.
+                        </p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🏭</div>
+                            <div>
+                                <h4>Advanced Manufacturing</h4>
+                                <p>10,000㎡ facility with CNC machining, laser cutting, and automated welding</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🔬</div>
+                            <div>
+                                <h4>R&D Innovation</h4>
+                                <p>Dedicated design team creating custom solutions for unique business needs</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✅</div>
+                            <div>
+                                <h4>Quality Assurance</h4>
+                                <p>ISO 9001 certified with 100% pre-delivery inspection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual" data-animate="fade-left">
+                    <div class="about-image-grid">
+                        <div class="image-card main-image">
+                            <div class="image-placeholder">
+                                <div class="placeholder-icon">🏭</div>
+                                <span>Manufacturing Facility</span>
+                            </div>
+                        </div>
+                        <div class="image-card small-image">
+                            <div class="image-placeholder">
+                                <div class="placeholder-icon">🔧</div>
+                                <span>Quality Control</span>
+                            </div>
+                        </div>
+                        <div class="image-card small-image">
+                            <div class="image-placeholder">
+                                <div class="placeholder-icon">📦</div>
+                                <span>Global Shipping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products" id="products">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Products</span>
+                <h2 class="section-title">Engineered for Your Success</h2>
+                <p class="section-desc">
+                    From food trailers to sanitation units, every product is custom-built to your specifications
+                </p>
+            </div>
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card" data-animate="fade-up">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🍔</div>
+                            <span>Food Trailer</span>
+                        </div>
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Food Trailers</h3>
+                        <p>Custom-built mobile kitchens for every cuisine. Available in multiple sizes with full equipment packages.</p>
+                        <ul class="product-features">
+                            <li>✓ Sizes: 3m - 12m length</li>
+                            <li>✓ Full kitchen equipment</li>
+                            <li>✓ Custom branding available</li>
+                        </ul>
+                        <a class='btn btn-primary' href='/food-trailer'>View Details</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🚛</div>
+                            <span>Food Truck</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Food Trucks</h3>
+                        <p>Turnkey food truck solutions with integrated kitchen systems. Road-ready and fully compliant.</p>
+                        <ul class="product-features">
+                            <li>✓ DOT certified chassis</li>
+                            <li>✓ Integrated utilities</li>
+                            <li>✓ Climate controlled</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🚻</div>
+                            <span>Toilet Trailer</span>
+                        </div>
+                        <div class="product-badge">Popular</div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Toilet Trailers</h3>
+                        <p>Luxury portable restroom solutions for events, construction sites, and remote locations.</p>
+                        <ul class="product-features">
+                            <li>✓ 2-10 stall configurations</li>
+                            <li>✓ Fresh water system</li>
+                            <li>✓ Climate control option</li>
+                        </ul>
+                        <a class='btn btn-primary' href='/toilet-trailer'>View Details</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card" data-animate="fade-up" data-delay="300">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🚿</div>
+                            <span>Restroom Trailer</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Restroom Trailers</h3>
+                        <p>Premium mobile restroom facilities with luxury finishes for high-end events and venues.</p>
+                        <ul class="product-features">
+                            <li>✓ Hotel-grade fixtures</li>
+                            <li>✓ ADA compliant options</li>
+                            <li>✓ Elegant interior design</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card" data-animate="fade-up" data-delay="400">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🚐</div>
+                            <span>RV Trailer</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>RV Trailers</h3>
+                        <p>Custom recreational vehicles and mobile living units built to your exact specifications.</p>
+                        <ul class="product-features">
+                            <li>✓ Fully customizable layout</li>
+                            <li>✓ Off-grid capabilities</li>
+                            <li>✓ Luxury interior options</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="product-card" data-animate="fade-up" data-delay="500">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <div class="placeholder-icon">🛁</div>
+                            <span>Shower Trailer</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Shower Trailers</h3>
+                        <p>Mobile shower facilities perfect for festivals, disaster relief, and remote work camps.</p>
+                        <ul class="product-features">
+                            <li>✓ Multiple shower stalls</li>
+                            <li>✓ Hot water system</li>
+                            <li>✓ Privacy partitions</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">End-to-End Solution Provider</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <rect x="8" y="12" width="32" height="24" rx="2" fill="currentColor" opacity="0.2"/>
+                            <path d="M12 20 L36 20 L36 32 L12 32 Z" fill="currentColor" opacity="0.4"/>
+                            <circle cx="24" cy="38" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Custom Design</h3>
+                    <p>Our engineering team works with you to design the perfect solution for your business needs.</p>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="100">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <path d="M24 8 L40 20 L40 36 L8 36 L8 20 Z" fill="currentColor" opacity="0.2"/>
+                            <rect x="20" y="24" width="8" height="12" fill="currentColor" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <h3>Manufacturing</h3>
+                    <p>State-of-the-art production facility with strict quality control at every stage.</p>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="200">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="20" r="8" fill="currentColor" opacity="0.2"/>
+                            <path d="M16 32 L32 32 L36 44 L12 44 Z" fill="currentColor" opacity="0.2"/>
+                            <path d="M20 20 L28 20 L28 28 L20 28 Z" fill="currentColor" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <h3>Global Shipping</h3>
+                    <p>Worldwide delivery with proper documentation and customs clearance support.</p>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <path d="M24 8 L38 16 L38 32 L24 40 L10 32 L10 16 Z" fill="currentColor" opacity="0.2"/>
+                            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <h3>After-Sales Support</h3>
+                    <p>Comprehensive warranty and lifetime technical support for all our products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <span class="section-tag">Contact Us</span>
+                    <h2 class="section-title">Ready to Start Your Project?</h2>
+                    <p>Get in touch with our team for a custom quote tailored to your needs.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Weifang Economic Development Zone<br>Shandong, China</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+86 XXX XXXX XXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@humtrailer.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon - Sat: 8:00 - 18:00 (GMT+8)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-animate="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Request a Quote</h3>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="product">Product Interest</label>
+                            <select id="product" name="product">
+                                <option value="">Select a product...</option>
+                                <option value="food-trailer">Food Trailer</option>
+                                <option value="food-truck">Food Truck</option>
+                                <option value="toilet-trailer">Toilet Trailer</option>
+                                <option value="restroom-trailer">Restroom Trailer</option>
+                                <option value="rv-trailer">RV Trailer</option>
+                                <option value="shower-trailer">Shower Trailer</option>
+                                <option value="custom">Custom Solution</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">HUMMINGBIRD</span>
+                    </div>
+                    <p>Premium manufacturer of custom food trailers, trucks, and sanitation solutions.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href='/food-trailer'>Food Trailers</a></li>
+                        <li><a href="#products">Food Trucks</a></li>
+                        <li><a href='/toilet-trailer'>Toilet Trailers</a></li>
+                        <li><a href="#products">Restroom Trailers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://hum.en.alibaba.com" target="_blank">Alibaba Store</a></li>
+                        <li><a href="#">WhatsApp</a></li>
+                        <li><a href="#">WeChat</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023-2026 Hummingbird Intelligent Manufacturing (Weifang) Intelligent Technology Co., Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
